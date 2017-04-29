@@ -1,4 +1,4 @@
-This curator app allows managing submit, review, approve, etc document findings.
+This curator app allows managing document findings i.e. view/submit/approve/etc
 
 App home
 http://207.154.213.120:8080/c4curator/home
